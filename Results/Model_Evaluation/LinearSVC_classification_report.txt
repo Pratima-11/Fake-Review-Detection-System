@@ -1,0 +1,10 @@
+Model: LinearSVC
+
+              precision    recall  f1-score   support
+
+           0       0.82      0.73      0.77      3150
+           1       0.76      0.84      0.80      3150
+
+    accuracy                           0.79      6300
+   macro avg       0.79      0.79      0.78      6300
+weighted avg       0.79      0.79      0.78      6300

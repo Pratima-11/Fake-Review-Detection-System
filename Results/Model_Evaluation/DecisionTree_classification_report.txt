@@ -1,0 +1,10 @@
+Model: DecisionTree
+
+              precision    recall  f1-score   support
+
+           0       0.72      0.74      0.73      3150
+           1       0.73      0.71      0.72      3150
+
+    accuracy                           0.72      6300
+   macro avg       0.72      0.72      0.72      6300
+weighted avg       0.72      0.72      0.72      6300
